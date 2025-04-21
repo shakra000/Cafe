@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>قهوة ع المفرق</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <ul>
+            <li><a href="#" class="nav-link" data-page="home">الرئيسية</a></li>
+            <li><a href="#" class="nav-link" data-page="products">منتجاتنا</a></li>
+            <li><a href="#" class="nav-link" data-page="contact">اتصل بنا</a></li>
+            <li><a href="#" class="nav-link" data-page="about">من نحن</a></li>
+        </ul>
+    </nav>
+
+    <!-- Home Page -->
+    <div id="home" class="page active">
+        <div class="cafe-name">
+            <h1>قهوة ع المفرق</h1>
+            <p>تجربة قهوة لا تُنسى...</p>
+        </div>
+    </div>
+
+    <!-- Products Page -->
+    <div id="products" class="page">
+        <h2 class="section-title">منتجاتنا</h2>
+        <div class="product-list">
+            <div class="product-item special" data-delay="0.1s">
+                <h3>Special Coffee</h3>
+                <p>قهوتنا المميزة التي تمزج بين أفضل الحبوب من حول العالم</p>
+            </div>
+            <div class="product-item" data-delay="0.3s">
+                <h3>Turkish Coffee</h3>
+                <p>قهوة تركية أصيلة بلمسة ع المفرق الخاصة</p>
+            </div>
+            <div class="product-item" data-delay="0.5s">
+                <h3>Dark Coffee</h3>
+                <p>للذواقة الذين يفضلون القهوة القوية والغنية</p>
+            </div>
+            <div class="product-item" data-delay="0.7s">
+                <h3>Arabic Coffee</h3>
+                <p>قهوة عربية تقليدية مع نكهة ع المفرق المميزة</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Page -->
+    <div id="contact" class="page">
+        <div class="contact-container">
+            <div class="contact-form">
+                <h2>اتصل بنا</h2>
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name">الاسم</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">الرسالة</label>
+                        <textarea id="message" name="message" required></textarea>
+                    </div>
+                    <button type="submit">إرسال</button>
+                </form>
+            </div>
+            <div class="contact-info">
+                <p>هاتف: <span>96178936310</span></p>
+                <p>بريد إلكتروني: <span>shakramejda@gmail.com</span></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- About Page -->
+    <div id="about" class="page">
+        <div class="about-content">
+            <h2>من نحن</h2>
+            <p class="en">Welcome to "قهوة ع المفرق" - where coffee becomes an experience. Our cafe is more than just a place to drink coffee; it's a destination where flavors, aromas, and traditions blend to create unforgettable moments. We source the finest coffee beans from around the world and prepare them with passion and expertise. Every cup tells a story, and we invite you to be part of ours.</p>
+            <p class="ar">مرحبًا بكم في "قهوة ع المفرق" - حيث تصبح القهوة تجربة. مقهانا ليس مجرد مكان لشرب القهوة؛ إنه وجهة تلتقي فيها النكهات والعطور والتقاليد لخلق لحظات لا تُنسى. نختار أفضل حبوب القهوة من حول العالم ونعدها بشغف وخبرة. كل فنجان يحكي قصة، ونحن ندعوكم لأن تكونوا جزءًا من قصتنا.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
