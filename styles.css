@@ -611,3 +611,10 @@ button[type="submit"]:hover::after {
         font-size: 1.1rem;
     }
 }
+
+/* Phone layout */
+@media (max-width: 768px) {
+    nav { padding: 12px 8px; justify-content: center; }
+    nav ul { margin-right: 0; gap: 14px; }
+    nav a { font-size: 0.95rem; padding: 4px 6px; }
+}
